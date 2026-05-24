@@ -1,0 +1,7 @@
+*.exe
+*.o
+*.out
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
